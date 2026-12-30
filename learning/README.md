@@ -78,4 +78,10 @@ Follow the [construction and proof](../science/result.md), then compare the [fin
 
 **M30** · Stack two independent layers and test the limits of identifiability.
 
+**Application.** Show that a constant orbital population gives a global section. Use the varying population to force agreement of two candidate detector calibrations. [Check the argument](../science/noisy-snapshots.md).
+
 [Return to the result](../README.md)
+
+## Unknown binary errors in occupation snapshots
+
+Read J. K. Asbóth, L. Oroszlány and A. Pályi, [*A Short Course on Topological Insulators*](https://arxiv.org/pdf/1509.02295), Chapter 2, especially Eq. (2.62). Show that a constant orbital population gives a global section. Use the varying population to force agreement of two candidate detector calibrations. Then follow the [joint argument](../science/noisy-snapshots.md).

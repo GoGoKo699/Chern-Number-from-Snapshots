@@ -17,6 +17,12 @@ Read the [model and proof](science/result.md) or follow the [30 learning milesto
 
 [Sources and connections](references/README.md) · [How to check the calculation](verification/README.md)
 
+## Unknown binary errors in occupation snapshots
+
+All orbital-resolved finite laws still determine the absolute Chern number of a gapped finite-range two-band model with one filled band. Independent positive-contrast readout may be uncalibrated but must repeat by orbital type.
+
+[Derivation](science/noisy-snapshots.md) · [Chiral-Index-Under-Noise](https://github.com/GoGoKo699/Chiral-Index-Under-Noise)
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).
