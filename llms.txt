@@ -1,0 +1,10 @@
+# Reading a Chern number from occupation snapshots
+
+> Full orbital-resolved position statistics determine the absolute Chern number for a filled band in a periodic finite-range two-band insulator, while two independent layers can hide the magnitude.
+
+- [Question and assumptions](README.md)
+- [Scientific argument](science/result.md) — What forces a common choice of sign?
+- [Learning route](learning/README.md) — What orientation does a snapshot lose?
+- [Related work](references/README.md)
+- [Reproduction](verification/README.md)
+- [Code](verification/check.py)
